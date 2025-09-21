@@ -13,8 +13,8 @@ import requests
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # 🔒 Hardcode your credentials here
-USERNAME = "B22120"
-PASSWORD = "pRED&824"
+USERNAME = ""
+PASSWORD = ""
 
 # Default values observed from the portal
 GOOGLE_CHECK_URL = "http://clients3.google.com/generate_204"
@@ -124,3 +124,4 @@ def auto_login():
 
 if __name__ == "__main__":
     auto_login()
+
